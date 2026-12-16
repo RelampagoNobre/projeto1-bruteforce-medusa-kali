@@ -1,0 +1,34 @@
+# Wordlist didática — uso exclusivo em laboratório controlado e isolado
+# Estas senhas são exemplos genéricos de senhas fracas/comuns encontradas
+# publicamente em estudos de segurança (ex: listas "Top Common Passwords").
+# NÃO representam credenciais reais de nenhum sistema ou pessoa.
+123456
+123456789
+12345678
+password
+Password1
+Password123
+admin
+admin123
+root
+toor
+teste
+teste123
+senha123
+qwerty
+qwerty123
+letmein
+welcome
+welcome1
+abc123
+iloveyou
+monkey
+dragon
+football
+1234567890
+000000
+111111
+123123
+P@ssw0rd
+Senha@123
+mudar123
